@@ -45,6 +45,10 @@ After generating , then you have webpack-dev-server in your project, just run:
 
     npm start
 
+To build the project for production, run:
+
+    npm run build
+
 Let's try [http://localhost:8080/webpack-dev-server/](http://localhost:8080/webpack-dev-server/)
 
 Hello world!

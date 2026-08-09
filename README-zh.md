@@ -39,4 +39,8 @@
 
     npm start
 
+如果需要压缩打包生产环境的代码，可以运行：
+
+    npm run build
+
 然后访问[http://localhost:8080/webpack-dev-server/](http://localhost:8080/webpack-dev-server/) 就可以开启你的React+Webpack+ES6模式的开发之旅啦！
